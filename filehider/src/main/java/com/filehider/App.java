@@ -1,6 +1,7 @@
 package com.filehider;
 
-import views.Welcome;
+import com.filehider.views.Welcome;
+
 
 public class App 
 {

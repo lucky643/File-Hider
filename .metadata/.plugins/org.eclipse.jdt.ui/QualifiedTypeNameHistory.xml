@@ -4,4 +4,8 @@
     <fullyQualifiedTypeName name="service.SendOTPService"/>
     <fullyQualifiedTypeName name="dao.UserDAO"/>
     <fullyQualifiedTypeName name="models.User"/>
+    <fullyQualifiedTypeName name="views.Welcome"/>
+    <fullyQualifiedTypeName name="views.UserView"/>
+    <fullyQualifiedTypeName name="javax.mail.Authenticator"/>
+    <fullyQualifiedTypeName name="javax.mail.PasswordAuthentication"/>
 </qualifiedTypeNameHistroy>
